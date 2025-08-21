@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resumo de CSS - Lucas Aguiar Barbosa</title>
+<body>
+  <header>
+    <h1>Resumo Completo de CSS</h1>
+    <nav>
+      <a href="#cascata">Cascata</a>
+    <a href="#especificidade">Especificidade</a>
+      <a href="#seletores">Seletores</a>
+     <a href="#pseudo">Pseudo-classes</a>
+      <a href="#display">Display</a>
+     <a href="#margin">Box Model</a>
+   </nav>
+ </header>
+ <main>
+   <section id="cascata">
+     <h2>Regra da Cascata</h2>
+     <p>A cascata define como os estilos são aplicados quando há conflitos.</p>
+     <ul>
+    <li>Importância (!important)</li>
+        <li>Especificidade</li>
+       <li>Origem (inline > externo)</li>
+        <li>Ordem de declaração</li>
+     </ul>
+   </section>
+   <section id="especificidade">
+     <h2>Especificidade</h2>
+     <p>A força de um seletor para definir o estilo:</p>
+     <ul>
+       <li>Tag: mais fraco</li>
+      <li>Classe: intermediário</li>
+     <li>Id: mais forte</li>
+     </ul>
+   </section>
+   <section id="seletores">
+     <h2>Combinação de Seletores</h2>
+     <div class="exemplo">
+       <p><strong>Descendente:</strong> <code>.primeiro h1</code></p>
+     <p><strong>Filho direto:</strong> <code>.primeira > h1</code></p>
+       <p><strong>Irmão adjacente:</strong> <code>.primeira h1 + h1</code></p>
+     </div>
+   </section>
+   <section id="pseudo">
+     <h2>Pseudo-classes</h2>
+     <ul>
+     <li><code>:first-child</code> → primeiro filho</li>
+       <li><code>:last-child</code> → último filho</li>
+      <li><code>:nth-child(n)</code> → filho na posição n</li>
+       <li><code>:nth-of-type(n)</code> → filho do tipo específico</li>
+     </ul>
+   </section>
+   <section id="display">
+     <h2>Display Inline x Block</h2>
+     <div class="inline-exemplo">
+       <p>Exemplo Inline: <span>texto1</span> <span>texto2</span> (lado a lado)</p>
+     </div>
+     <div class="block-exemplo">
+          <p>Exemplo Block:</p>
+       <div>Bloco 1</div>
+       <div>Bloco 2</div>
+     </div>
+   </section>
+   <section id="margin">
+     <h2>Box Model</h2>
+     <p>O box model é formado por: <strong>margin, border, padding e conteúdo</strong>.</p>
+     <ul>
+    <li><strong>Margin</strong>: espaço externo</li>
+       <li><strong>Padding</strong>: espaço interno</li>
+        <li><strong>Border</strong>: borda do elemento</li>
+     </ul>
+     <p>Shorthands:</p>
+     <ul>
+        <li>1 valor: todos os lados</li>
+       <li>2 valores: vertical | horizontal</li>
+    <li>3 valores: topo | horizontal | baixo</li>
+        <li>4 valores: topo | direita | baixo | esquerda</li>
+     </ul>
+     <p><strong>Box-sizing:</strong> border-box → inclui borda e padding no tamanho do elemento.</p>
+   </section>
+ </main>
+</body>
+</html>
