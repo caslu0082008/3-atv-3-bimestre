@@ -1,0 +1,119 @@
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: #4a90e2;
+  color: #FDF5E6;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: .5rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: .5rem .8rem;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  background: white;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #4a90e2;
+  margin-bottom: 1rem;
+}
+
+section ul {
+  margin-left: 1.5rem;
+  list-style: disc;
+}
+
+code {
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: Consolas, monospace;
+  color: #c7254e;
+}
+
+.exemplo, .inline-exemplo, .block-exemplo {
+  background: #f0f4f8;
+  padding: 1rem;
+  border-left: 4px solid #4a90e2;
+  margin-top: 1rem;
+  border-radius: 6px;
+}
+
+.inline-exemplo span {
+  display: inline;
+  background: #d1ecf1;
+  padding: 2px 6px;
+  margin: 2px;
+  border-radius: 4px;
+}
+
+.block-exemplo div {
+  background: #D8BFD8;
+  padding: 8px;
+  margin: 4px 0;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: .5rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+}
+ 
